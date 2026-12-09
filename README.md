@@ -4,7 +4,7 @@
 
 **AI Innovation Architect · Telecom & Software Engineer**
 
-*10+ years building robust, scalable, and high-quality software*
+*15+ years building robust, scalable, and high-quality software*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-armandofreitas.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://armandofreitas.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-armandojf25-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/armandojf25/)
