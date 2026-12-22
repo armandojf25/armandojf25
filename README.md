@@ -143,6 +143,75 @@ Desktop GTK4/libadwaita application that allows creating tasks, tracking time, a
 
 ---
 
+## Other Projects
+
+### Rust
+
+| Project | Description |
+|---|---|
+| [rust-web-server](https://github.com/armandojf25/rust-web-server) | REST API with Axum, SQLx, SQLite, tower-http |
+| [rust-cli-tools](https://github.com/armandojf25/rust-cli-tools) | CLI tools in Rust: file hasher, JSON formatter, port scanner |
+| [rust-field-encryption](https://github.com/armandojf25/rust-field-encryption) | AES-256-GCM field-level encryption for database columns |
+| [rust-lambda-template](https://github.com/armandojf25/rust-lambda-template) | Axum on AWS Lambda with dual-mode runtime |
+| [axum-hmac-auth](https://github.com/armandojf25/axum-hmac-auth) | HMAC middleware for Axum that verifies request signatures |
+
+### Python & AI
+
+| Project | Description |
+|---|---|
+| [ai-agent-framework](https://github.com/armandojf25/ai-agent-framework) | Minimal AI agent framework with ReAct pattern, tool use, memory |
+| [openai-experiments](https://github.com/armandojf25/openai-experiments) | OpenAI API experiments: chatbot, summarizer, token counter |
+| [telegram-bot-python](https://github.com/armandojf25/telegram-bot-python) | Telegram assistant bot with weather, reminders |
+| [python-automation](https://github.com/armandojf25/python-automation) | Automation scripts: email sender, PDF generator, Excel processor |
+| [python-scripts](https://github.com/armandojf25/python-scripts) | Utility scripts: web scraper, file renamer, API consumer, password generator |
+| [nats-fastapi-bridge](https://github.com/armandojf25/nats-fastapi-bridge) | Request/reply over NATS JetStream for FastAPI |
+| [nats-courier](https://github.com/armandojf25/nats-courier) | Forward NATS JetStream messages to HTTP services and reply |
+| [docker-ml-stack](https://github.com/armandojf25/docker-ml-stack) | Docker Compose template for ML inference behind NATS JetStream |
+
+### TypeScript & React
+
+| Project | Description |
+|---|---|
+| [microservices-nats](https://github.com/armandojf25/microservices-nats) | Event-driven microservices with NATS JetStream, Fastify |
+| [nextjs-blog](https://github.com/armandojf25/nextjs-blog) | Blog with Next.js App Router, MDX, Tailwind CSS |
+| [typescript-node-api](https://github.com/armandojf25/typescript-node-api) | REST API with TypeScript, Express, TypeORM, PostgreSQL, JWT |
+| [react-weather-app](https://github.com/armandojf25/react-weather-app) | Weather dashboard with React, OpenWeatherMap API, dark mode |
+| [react-hooks-dashboard](https://github.com/armandojf25/react-hooks-dashboard) | Admin dashboard with React, custom hooks, Chart.js, dark mode |
+| [nextjs-landing](https://github.com/armandojf25/nextjs-landing) | Landing page with Next.js, Tailwind CSS, SSG, SEO optimized |
+| [task-manager-api](https://github.com/armandojf25/task-manager-api) | Task management REST API with Node.js, Express, MongoDB, JWT |
+| [lullovi-landing](https://github.com/armandojf25/lullovi-landing) | Coming soon landing page for Lullovi brand |
+
+### PHP
+
+| Project | Description |
+|---|---|
+| [symfony-api-platform](https://github.com/armandojf25/symfony-api-platform) | REST/GraphQL API with Symfony and API Platform |
+| [symfony4-ecommerce](https://github.com/armandojf25/symfony4-ecommerce) | E-commerce platform with Symfony, Doctrine, Twig and Stripe |
+| [symfony-task-manager](https://github.com/armandojf25/symfony-task-manager) | Task manager app with Symfony, Doctrine ORM, FOSUserBundle |
+| [laravel-api-rest](https://github.com/armandojf25/laravel-api-rest) | RESTful API with Laravel, Passport OAuth2, API Resources |
+| [php-blog-cms](https://github.com/armandojf25/php-blog-cms) | Blog CMS built with PHP, MVC pattern, PDO/MySQL |
+| [vue-spa-contacts](https://github.com/armandojf25/vue-spa-contacts) | Contact manager SPA with Vue.js, Vuex, Vue Router and PHP API |
+
+### Infrastructure & DevOps
+
+| Project | Description |
+|---|---|
+| [docker-homelab](https://github.com/armandojf25/docker-homelab) | Self-hosted homelab: Traefik, Nextcloud, Grafana, Prometheus, Portainer |
+| [docker-lamp-stack](https://github.com/armandojf25/docker-lamp-stack) | Docker LAMP stack with PHP-FPM, Nginx, MySQL, phpMyAdmin, Mailhog |
+| [github-actions-ci](https://github.com/armandojf25/github-actions-ci) | CI/CD workflows for Node, PHP, Python, Docker build and VPS deploy |
+| [dotfiles](https://github.com/armandojf25/dotfiles) | My dotfiles: zsh, neovim (Lua), tmux, git config |
+
+### Mobile & Other
+
+| Project | Description |
+|---|---|
+| [ios-habit-tracker](https://github.com/armandojf25/ios-habit-tracker) | Habit tracking app built with SwiftUI, MVVM, iOS 17 |
+| [godot-platformer](https://github.com/armandojf25/godot-platformer) | 2D platformer with Godot 4.2, pixel art, enemy AI, collectibles |
+| [portfolio-v1](https://github.com/armandojf25/portfolio-v1) | Personal portfolio with vanilla HTML/CSS/JS and GSAP animations |
+| [jquery-games](https://github.com/armandojf25/jquery-games) | Mini browser games (Snake, Memory, Quiz) built with jQuery and Canvas |
+
+---
+
 <div align="center">
 
 ### Tech I work with
