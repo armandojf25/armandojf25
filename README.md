@@ -207,7 +207,6 @@ Desktop GTK4/libadwaita application that allows creating tasks, tracking time, a
 |---|---|
 | [ios-habit-tracker](https://github.com/armandojf25/ios-habit-tracker) | Habit tracking app built with SwiftUI, MVVM, iOS 17 |
 | [godot-platformer](https://github.com/armandojf25/godot-platformer) | 2D platformer with Godot 4.2, pixel art, enemy AI, collectibles |
-| [portfolio-v1](https://github.com/armandojf25/portfolio-v1) | Personal portfolio with vanilla HTML/CSS/JS and GSAP animations |
 | [jquery-games](https://github.com/armandojf25/jquery-games) | Mini browser games (Snake, Memory, Quiz) built with jQuery and Canvas |
 
 ---
