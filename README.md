@@ -172,6 +172,7 @@ Desktop GTK4/libadwaita application that allows creating tasks, tracking time, a
 
 | Project | Description |
 |---|---|
+| [portfolio-v3](https://github.com/armandojf25/portfolio-v3) | Current portfolio at armandofreitas.dev, Next.js, Framer Motion, Tailwind CSS |
 | [microservices-nats](https://github.com/armandojf25/microservices-nats) | Event-driven microservices with NATS JetStream, Fastify |
 | [nextjs-blog](https://github.com/armandojf25/nextjs-blog) | Blog with Next.js App Router, MDX, Tailwind CSS |
 | [typescript-node-api](https://github.com/armandojf25/typescript-node-api) | REST API with TypeScript, Express, TypeORM, PostgreSQL, JWT |
