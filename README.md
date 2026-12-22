@@ -20,6 +20,11 @@ AI Innovation Architect at **Singular Bank** (Madrid, Spain), where I design and
 
 Passionate about creating products that solve real problems - from enterprise banking platforms to consumer mobile apps used by parents around the world.
 
+**Currently:**
+- Building AOS, an agent orchestration system in Rust and Python
+- Contributing to Rust open source projects
+- Expanding Lullovi to new markets
+
 ---
 
 ## Featured Projects
@@ -77,6 +82,30 @@ Full-stack monitoring built with **Rust/Axum** backend and **Next.js 15** dashbo
 <br>
 
 `Rust` · `Axum` · `Next.js 15` · `React 19` · `TypeScript` · `PostgreSQL` · `InfluxDB` · `Docker` · `Amazon Chronos 2` · `OpenAI` · `WebSockets` · `SNMP`
+
+</details>
+
+---
+
+### AOS - Agent Orchestration System *(in progress)*
+
+> Agent orchestration system built with Rust and Python. Multi-provider LLM support, NATS JetStream messaging, PostgreSQL checkpointing, MCP server, WASM plugin system, and eval-driven development.
+
+A polyglot architecture where Rust handles the high-performance gateway, worker sidecars, and plugin runtime, while Python powers the LangGraph-based agent orchestration. Features hot-swappable specialist agents via NATS service discovery, counterfactual replay for debugging, and a React Flow dashboard for real-time visualization.
+
+<details>
+<summary><b>Tech Stack</b></summary>
+<br>
+
+| Layer | Technologies |
+|---|---|
+| **Gateway** | Rust, Axum, Tonic, Tower (REST, gRPC, SSE, WebSocket, MCP) |
+| **Orchestration** | Python, LangGraph, OpenAI, Anthropic, Ollama |
+| **Messaging** | NATS JetStream, KV, Pub/Sub |
+| **Persistence** | PostgreSQL, ChromaDB |
+| **Plugins** | WebAssembly (Wasmtime, WASI) |
+| **Observability** | OpenTelemetry, Langfuse |
+| **Frontend** | React 19, Next.js, React Flow, Streamlit |
 
 </details>
 
