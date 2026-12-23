@@ -21,7 +21,7 @@ AI Innovation Architect at **Singular Bank** (Madrid, Spain), where I design and
 Passionate about creating products that solve real problems - from enterprise banking platforms to consumer mobile apps used by parents around the world.
 
 **Currently:**
-- Building AOS, an agent orchestration system in Rust and Python
+- Finished [AOS](https://github.com/armandojf25/AOS), a multi-agent orchestration system in Rust + Python
 - Contributing to Rust open source projects
 - Expanding Lullovi to new markets
 
@@ -87,11 +87,11 @@ Full-stack monitoring built with **Rust/Axum** backend and **Next.js 15** dashbo
 
 ---
 
-### AOS - Agent Orchestration System *(in progress)*
+### [AOS - Agent Orchestration System](https://github.com/armandojf25/AOS)
 
-> Agent orchestration system built with Rust and Python. Multi-provider LLM support, NATS JetStream messaging, PostgreSQL checkpointing, MCP server, WASM plugin system, and eval-driven development.
+> Multi-agent orchestration system — Rust gateway + Python LangGraph agents + NATS JetStream backbone. Works offline with mock LLMs, falls back across providers with circuit breaker, and exposes agents as MCP tools.
 
-A polyglot architecture where Rust handles the high-performance gateway, worker sidecars, and plugin runtime, while Python powers the LangGraph-based agent orchestration. Features hot-swappable specialist agents via NATS service discovery, counterfactual replay for debugging, and a React Flow dashboard for real-time visualization.
+Polyglot architecture: Rust (Axum + Tonic) for the API gateway and worker sidecar, Python (LangGraph) for agent intelligence, NATS for task queues, KV state, and real-time events. Includes an eval harness, counterfactual replay, WASM plugin system, human-in-the-loop approvals, and cost tracking per agent/model.
 
 <details>
 <summary><b>Tech Stack</b></summary>
@@ -99,13 +99,14 @@ A polyglot architecture where Rust handles the high-performance gateway, worker 
 
 | Layer | Technologies |
 |---|---|
-| **Gateway** | Rust, Axum, Tonic, Tower (REST, gRPC, SSE, WebSocket, MCP) |
+| **Gateway** | Rust, Axum, Tonic, Tower (REST, gRPC, SSE, JWT, rate limiting) |
 | **Orchestration** | Python, LangGraph, OpenAI, Anthropic, Ollama |
 | **Messaging** | NATS JetStream, KV, Pub/Sub |
 | **Persistence** | PostgreSQL, ChromaDB |
 | **Plugins** | WebAssembly (Wasmtime, WASI) |
-| **Observability** | OpenTelemetry, Langfuse |
-| **Frontend** | React 19, Next.js, React Flow, Streamlit |
+| **Observability** | OpenTelemetry (GenAI conventions) |
+| **Frontend** | React 19, React Flow, Streamlit |
+| **Standard** | MCP Server (spec 2026-07-28) |
 
 </details>
 
